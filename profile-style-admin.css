@@ -1,0 +1,181 @@
+/* =====================================================
+   profile-style.css - base styles (navbar, profile layout, footer)
+   Matches the Supremo Furbabies user profile design.
+   ===================================================== */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Times New Roman", Georgia, serif;
+    background: #fef7e4;
+    color: #6b4935;
+    line-height: 1.4;
+}
+
+a { color: inherit; }
+svg { fill: currentColor; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    height: 112px;
+    padding: 0 70px;
+    background: #58554f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.logo img { height: 84px; display: block; }
+
+.nav-links { display: flex; align-items: center; gap: 34px; list-style: none; }
+.nav-links a { text-decoration: none; color: #fff; font-weight: 700; font-size: 21px; transition: color .2s; }
+.nav-links a:hover { color: #e8a860; }
+
+.dropdown { position: relative; }
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: #58554f;
+    border-radius: 0 0 8px 8px;
+    list-style: none;
+    padding: 6px 0;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+}
+.dropdown:hover .dropdown-content { display: block; }
+.dropdown-content a { display: block; padding: 10px 18px; font-size: 17px; }
+.dropdown-content a:hover { background: rgba(255, 255, 255, .08); }
+
+.nav-buttons { display: flex; align-items: center; gap: 16px; }
+.profile-nav {
+    width: 58px; height: 58px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    transition: background .2s;
+}
+.profile-nav svg { width: 28px; height: 28px; fill: none; stroke: #fff; stroke-width: 2; }
+.profile-nav:hover { background: rgba(255, 255, 255, .12); }
+
+.btn-donate {
+    background: #e8a860;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 21px;
+    padding: 12px 27px;
+    border-radius: 999px;
+    transition: background .2s;
+}
+.btn-donate:hover { background: #d4944b; }
+
+/* ---------- Page + welcome ---------- */
+.profile-page { min-height: 70vh; padding: 90px 0 70px; }
+.page-wrap { max-width: 1460px; margin: 0 auto; padding: 0 30px; }
+
+.welcome-section { display: flex; align-items: center; gap: 28px; margin-bottom: 18px; }
+.welcome-paws { width: 90px; height: 90px; flex-shrink: 0; color: #3d2c5e; }
+.welcome-section h1 { color: #000; font-size: 54px; font-weight: 700; line-height: 1.1; }
+.welcome-section .email { color: #6b4935; font-size: 19px; margin-top: 8px; }
+
+/* ---------- Two-column layout ---------- */
+.profile-content {
+    display: grid;
+    grid-template-columns: 345px 1fr;
+    gap: 28px;
+    align-items: start;
+    margin-left: 32px;
+}
+
+/* ---------- Left profile card ---------- */
+.profile-card {
+    background: #f5eedb;
+    border: 1px solid #d9d0bb;
+    border-radius: 12px;
+    padding: 28px 28px 28px;
+    text-align: center;
+}
+.profile-picture {
+    width: 90px; height: 90px;
+    margin: 0 auto 14px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+    background: #e5dfd0;
+    color: #3d2c5e;
+}
+.profile-picture svg { width: 58px; height: 58px; }
+.profile-card h2 { color: #000; font-size: 26px; font-weight: 700; }
+.profile-email { color: #6b4935; font-size: 14px; margin-top: 4px; word-break: break-all; }
+.profile-divider { height: 1px; background: #d9d0bb; margin: 20px 0; }
+
+.profile-stat { display: flex; align-items: center; gap: 18px; text-align: left; margin-bottom: 22px; }
+.stat-icon { width: 36px; flex-shrink: 0; text-align: center; font-size: 36px; line-height: 1; color: #3d2c5e; }
+.stat-icon svg { width: 38px; height: 38px; }
+.stat-icon.heart { color: #e6a765; }
+.profile-stat small { display: block; color: #6b4935; font-size: 13px; }
+.profile-stat strong { color: #000; font-size: 22px; }
+
+.logout-btn {
+    display: block;
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 4px;
+    background: #f4b1a2;
+    color: #6b4935;
+    text-decoration: none;
+    font-size: 17px;
+    text-align: center;
+    transition: background .2s;
+}
+.logout-btn:hover { background: #ee9c8a; }
+
+/* ---------- Right card ---------- */
+.adopted-section,
+.full-card {
+    background: #fffaec;
+    border: 1px solid #d9d0bb;
+    border-radius: 12px;
+    padding: 30px 32px;
+}
+.adopted-section h2,
+.full-card h2 { color: #6b4935; font-size: 32px; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+.h2-paw { width: 36px; height: 36px; color: #3d2c5e; flex-shrink: 0; }
+.animals-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+
+.full-card { margin: 40px 0 0 32px; }
+.full-card > p { font-size: 18px; }
+
+/* ---------- Footer ---------- */
+.main-footer { background: #58554f; color: #fff; padding: 44px 70px; }
+.footer-container { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1.6fr 1fr; gap: 50px; }
+.footer-logo { font-size: 28px; line-height: 1.2; margin-bottom: 14px; }
+.social-links { display: flex; gap: 12px; }
+.social-links img { width: 34px; height: 34px; object-fit: contain; }
+.footer-mailing h3 { margin-bottom: 8px; font-size: 20px; }
+.footer-mailing p { font-size: 15px; margin-bottom: 12px; }
+.footer-input { width: 100%; padding: 10px 12px; border: none; border-radius: 6px; font-size: 15px; font-family: inherit; }
+.footer-links ul { list-style: none; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a { text-decoration: none; font-size: 14px; letter-spacing: .5px; }
+.footer-links a:hover { color: #e8a860; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+    .navbar { height: auto; flex-wrap: wrap; padding: 12px 24px; }
+    .nav-links { flex-wrap: wrap; gap: 16px; }
+    .nav-links a { font-size: 17px; }
+}
+@media (max-width: 900px) {
+    .profile-page { padding: 40px 0; }
+    .profile-content { grid-template-columns: 1fr; margin-left: 0; }
+    .full-card { margin-left: 0; }
+    .welcome-section h1 { font-size: 34px; }
+    .animals-grid { grid-template-columns: 1fr; }
+    .footer-container { grid-template-columns: 1fr; }
+    .main-footer { padding: 36px 24px; }
+}

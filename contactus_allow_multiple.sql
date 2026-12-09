@@ -1,0 +1,1 @@
+ALTER TABLE `contactus` DROP INDEX `phoneNumber`;

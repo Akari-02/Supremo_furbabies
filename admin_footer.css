@@ -1,0 +1,48 @@
+.footer-subscribe {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+    max-width: 560px;
+}
+
+.footer-subscribe .footer-input {
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+}
+
+.footer-submit {
+    flex-shrink: 0;
+    padding: 12px 26px;
+    background-color: #f29b59;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: 'Alice', serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.footer-submit:hover {
+    background-color: #d48f4d;
+    transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+    .footer-subscribe {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-subscribe {
+        flex-direction: column;
+    }
+
+    .footer-submit {
+        width: 100%;
+    }
+}

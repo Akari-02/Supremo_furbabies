@@ -1,0 +1,462 @@
+body {
+    opacity: 0;
+    animation: fadeInPage 0.8s ease forwards;
+}
+
+@keyframes fadeInPage {
+    to {
+        opacity: 1;
+    }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Alice', serif;
+}
+
+.navbar {
+    width: 100%;
+    height: 65px;
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 50px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    transition: 0.3s ease;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    line-height: 1;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+.nav-links a.active {
+    color: #e6a765;
+    text-decoration: underline;
+    text-decoration-color: #e6a765;
+    text-underline-offset: 5px;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+/* --- HOVER DROPDOWN LOGIC --- */
+
+.dropdown {
+    position: relative;
+}
+
+/* Itatago ang menu sa simula */
+.dropdown-content {
+    display: none; 
+    position: absolute;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    padding: 10px 0;
+    top: 100%; /* Dikit sa ilalim ng text */
+    left: 0;
+    list-style: none;
+    
+}
+
+/* LALABAS ANG MENU PAG NADAANAN NG KURSOR */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content li a {
+    color: #333 !important;
+    padding: 10px 20px;
+    display: block;
+    font-size: 14px;
+}
+
+.dropdown-content li a:hover {
+    background-color: #f1f1f1;
+    color: #e6a765 !important;
+}
+
+/* Buttons and Hero Text */
+.btn-donate-nav {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e6a765;
+    padding: 10px 25px;
+    margin-left: 15px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: 0.3s ease;
+}
+
+.btn-donate-nav:hover {
+    background-color: #d48f4d;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* FOOTER */
+.main-footer {
+  background-color: #000000;
+  color: white;
+  padding: 60px 50px;
+  font-family: 'Alice', serif;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.footer-brand {
+  flex: 1;
+}
+
+.footer-logo {
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-links img {
+  width: 35px;
+  height: 35px;
+  transition: transform 0.3s ease;
+  color: #f29b59;
+}
+
+.footer-mailing {
+  flex: 2;
+}
+
+.footer-mailing h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.footer-mailing p {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  max-width: 400px;
+}
+
+.footer-input {
+  width: 100%;
+  max-width: 450px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.footer-links {
+  flex: 1;
+}
+
+.footer-links ul {
+  list-style: none;
+  text-align: left;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f29b59;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links ul {
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .footer-mailing p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.adoption-page {
+    background: #fffaec;
+}
+
+.page-header {
+    position: relative;
+    z-index: 1000;
+}
+
+.adoption-form-section {
+    padding: 110px 20px 40px;
+    background: #fffaec;
+}
+
+.form-container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #d9d0bb;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    padding: 34px 38px 40px;
+    scroll-margin-top: 90px;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #8a5238;
+    font-size: 30px;
+    margin-bottom: 24px;
+}
+
+.adoption-form label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #6b4935;
+}
+
+.adoption-form input[type="text"],
+.adoption-form input[type="tel"],
+.adoption-form input[type="email"],
+.adoption-form input[type="url"],
+.adoption-form input[type="date"],
+.adoption-form textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background: #fff;
+    color: #333;
+}
+
+.adoption-form input:focus,
+.adoption-form textarea:focus {
+    outline: none;
+    border-color: #e8a860;
+    box-shadow: 0 0 0 3px rgba(232, 168, 96, 0.2);
+}
+
+.adoption-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    padding: 4px 0;
+}
+
+.adoption-form .radio-group label,
+.adoption-form .checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+
+.adoption-form input[type="radio"],
+.adoption-form input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #e8a860;
+    cursor: pointer;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    margin-top: 28px;
+    padding: 14px;
+    background: #e8a860;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-submit:hover {
+    background: #d4944b;
+    transform: translateY(-1px);
+}
+
+.email-input-wrapper {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .adoption-form-section {
+        padding: 100px 12px 30px;
+    }
+
+    .form-container {
+        padding: 24px 18px 28px;
+    }
+
+    .form-container h2 {
+        font-size: 24px;
+    }
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.nav-buttons .profile-nav {
+    width: 42px;
+    height: 42px;
+    margin-left: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    box-shadow: none;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.nav-buttons .profile-nav svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    display: block;
+    transition: transform 0.3s ease, stroke 0.3s ease;
+}
+
+.nav-buttons .profile-nav:hover svg,
+.nav-buttons .profile-nav.active svg {
+    stroke: #e6a765;
+    transform: scale(1.1);
+}
+
+.nav-buttons .btn-donate {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e6a765;
+    padding: 10px 25px;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: 0.3s ease;
+}
+
+.nav-buttons .btn-donate:hover {
+    background-color: #d48f4d;
+    color: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}

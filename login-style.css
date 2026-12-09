@@ -1,0 +1,311 @@
+
+
+@media (max-width: 1300px) {
+
+    .navbar {
+        padding: 8px 20px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links li a {
+        font-size: 0.85rem;
+    }
+
+    .btn-login,
+    .btn-signup,
+    .btn-donate-nav {
+        padding: 8px 14px !important;
+        font-size: 0.85rem !important;
+    }
+
+    .btn-donate-nav {
+        margin-left: 8px;
+    }
+}
+
+
+.btn-login,
+.btn-signup {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white !important;
+    background-color: #e6a765 !important;
+    font-weight: bold;
+    font-family: 'Alice', serif;
+    font-size: 0.95rem;
+    padding: 9px 15px;
+    border-radius: 8px;
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        height: auto !important;
+        min-height: 65px !important;
+        padding: 10px 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        order: 3;
+        gap: 10px;
+        margin-top: 8px;
+    }
+
+    .nav-actions {
+        order: 2;
+        margin-left: auto;
+    }
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.btn-signup {
+    margin-left: 8px;
+}
+
+.btn-login:hover,
+.btn-signup:hover {
+    background-color: #d48f4d !important;
+}
+
+
+
+/* ---- Hero layout override (keeps the
+   same background as home-style.css's
+   .hero, just centers the card instead
+   of hero text) ---- */
+
+.login-hero {
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px 60px;
+    height: auto;
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('Pictures/Home.jpg') no-repeat center center / cover;
+}
+
+
+/* ---- Auth Card ---- */
+
+.auth-card {
+    background: rgba(40, 28, 16, 0.6);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    border-radius: 20px;
+    padding: 40px 48px 32px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    font-family: 'Alice', serif;
+}
+
+.auth-card h1 {
+    font-size: 2.2rem;
+    font-weight: 900;
+    font-style: italic;
+    margin: 0 0 8px;
+}
+
+.auth-card .subtitle {
+    margin: 0 0 24px;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.field {
+    text-align: left;
+    margin-bottom: 14px;
+}
+
+.field label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.field input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: none;
+    background: #fdfaf3;
+    font-family: 'Alice', serif;
+    font-size: 0.9rem;
+    color: #4a3d2f;
+}
+
+.field input:focus {
+    outline: 3px solid #e6a765;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border-radius: 25px;
+    border: none;
+    background: #e6a765;
+    color: white;
+    font-weight: bold;
+    font-family: 'Alice', serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: #d48f4d;
+    transform: scale(1.02);
+}
+
+.switch-line {
+    margin-top: 16px;
+    font-size: 0.85rem;
+}
+
+.switch-line a {
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.view {
+    display: none;
+}
+
+.view.active {
+    display: block;
+}
+
+.auth-error {
+    color: #ffd6d6;
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+
+/* ---- Mobile ---- */
+
+@media (max-width: 700px) {
+
+    .auth-card {
+        padding: 30px 24px;
+    }
+
+}
+
+/* HAMBURGER BUTTON */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 34px;
+    height: 34px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1002;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+}
+
+@media (max-width: 1100px) {
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: fixed;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        background: rgba(0, 0, 0, 0.95);
+        padding: 10px 0;
+        z-index: 1001;
+        max-height: calc(100vh - 65px);
+        overflow-y: auto;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links li a {
+        display: block;
+        width: 100%;
+        padding: 14px 25px;
+    }
+
+    .dropdown-content {
+        position: static;
+        box-shadow: none;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 0;
+    }
+
+    .dropdown-content li a {
+        color: white !important;
+        padding-left: 40px;
+    }
+
+    .dropdown-content li a:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: #e6a765 !important;
+    }
+
+    .nav-actions {
+        gap: 6px;
+    }
+
+    .btn-login,
+    .btn-signup,
+    .btn-donate-nav {
+        padding: 7px 10px !important;
+        font-size: 0.75rem !important;
+    }
+
+    .btn-donate-nav {
+        margin-left: 4px;
+    }
+}

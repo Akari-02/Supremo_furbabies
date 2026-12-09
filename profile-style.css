@@ -1,0 +1,626 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Alice', serif;
+}
+
+body {
+    background: #fdf6e3;
+    color: #333;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 8px 50px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.logo img {
+    height: 60px;
+}
+
+
+.nav-links {
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+
+    gap: 25px;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+.dropdown-content {
+    display: none;
+
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    min-width: 180px;
+
+    background: white;
+
+    border-radius: 5px;
+
+    padding: 10px 0;
+
+    list-style: none;
+
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content li {
+    width: 100%;
+}
+
+.dropdown-content a {
+    display: block;
+
+    color: #333;
+
+    padding: 10px 20px;
+}
+
+.dropdown-content a:hover {
+    background: #f1f1f1;
+    color: #d48f4d;
+}
+
+
+/* ================= NAV BUTTONS ================= */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-nav {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid white;
+    border-radius: 50%;
+
+    transition: 0.2s ease;
+}
+
+.profile-nav:hover {
+    background: #e6a765;
+    border-color: #e6a765;
+}
+
+.profile-nav svg {
+    width: 25px;
+    height: 25px;
+
+    fill: none;
+    stroke: white;
+
+    stroke-width: 2;
+}
+
+
+.btn-donate {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 10px 20px;
+
+    border-radius: 999px;
+
+    background: #e6a765;
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.btn-donate:hover {
+    background: #d48f4d;
+}
+
+
+/* ================= PROFILE PAGE ================= */
+
+.profile-page {
+    min-height: 70vh;
+
+    padding-top: 125px;
+    padding-bottom: 30px;
+
+    background: #fdf6e3;
+}
+
+
+/* ================= WELCOME ================= */
+
+.welcome-section {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 20px 50px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.welcome-section h1 {
+    font-size: 38px;
+    color: #050505;
+}
+
+.email {
+    margin-top: 5px;
+    color: #6d5038;
+    font-size: 14px;
+}
+
+.welcome-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 55px;
+}
+
+
+/* ================= PROFILE CONTENT ================= */
+
+.profile-content {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 0 30px 30px;
+
+    display: flex;
+
+    gap: 20px;
+
+    align-items: flex-start;
+}
+
+
+/* ================= PROFILE CARD ================= */
+
+.profile-card {
+    width: 250px;
+
+    background: #f5efd9;
+
+    border: 1px solid #d8ceb0;
+
+    border-radius: 8px;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+.profile-picture {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 10px;
+
+    border-radius: 50%;
+
+    background: #ddd8c5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+}
+
+.profile-card h2 {
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+.profile-email {
+    font-size: 10px;
+    color: #806f5a;
+}
+
+.profile-divider {
+    height: 1px;
+
+    background: #d8ceb0;
+
+    margin: 15px 5px;
+}
+
+
+/* ================= PROFILE STATS ================= */
+
+.profile-stat {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    text-align: left;
+
+    margin-bottom: 16px;
+}
+
+.stat-icon {
+    font-size: 30px;
+
+    width: 35px;
+
+    text-align: center;
+}
+
+.heart {
+    color: #e6a765;
+}
+
+.paw {
+    color: #a78868;
+}
+
+.profile-stat small {
+    display: block;
+
+    font-size: 9px;
+
+    color: #555;
+}
+
+.profile-stat strong {
+    display: block;
+
+    font-size: 15px;
+
+    color: #222;
+}
+
+
+/* ================= LOGOUT ================= */
+
+.logout-btn {
+    display: block;
+
+    width: 100%;
+
+    padding: 8px;
+
+    background: #f4b8a7;
+
+    color: #713d2d;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background: #eda994;
+}
+
+
+/* ================= ADOPTED ANIMALS ================= */
+
+.adopted-section {
+    flex: 1;
+
+    background: #fffaf0;
+
+    border: 1px solid #d8ceb0;
+
+    border-radius: 8px;
+
+    padding: 18px 22px 20px;
+}
+
+.adopted-section h2 {
+    color: #6b4935;
+
+    font-size: 24px;
+
+    margin-bottom: 15px;
+}
+
+.animals-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+
+/* ================= ANIMAL CARD ================= */
+
+.animal-card {
+    border: 1px solid #b9a993;
+
+    border-radius: 8px;
+
+    background: white;
+
+    padding: 6px;
+
+    overflow: hidden;
+}
+
+.animal-card img {
+    width: 100%;
+    height: 100px;
+
+    object-fit: cover;
+
+    border-radius: 7px;
+}
+
+.animal-card h3 {
+    color: #8a5238;
+
+    font-size: 14px;
+
+    margin-top: 2px;
+}
+
+.animal-card p {
+    font-size: 9px;
+
+    margin-top: 2px;
+
+    color: #333;
+}
+
+
+/* ================= FOOTER ================= */
+/* Same look as the footer on the home page */
+
+.main-footer {
+    width: 100%;
+
+    padding: 60px 50px;
+
+    background-color: #000000;
+
+    color: white;
+
+    font-family: 'Alice', serif;
+}
+
+.footer-container {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    gap: 40px;
+}
+
+.footer-brand {
+    flex: 1;
+}
+
+.footer-logo {
+    font-size: 2.5rem;
+    font-weight: 900;
+
+    line-height: 1.1;
+
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+
+    gap: 15px;
+}
+
+.social-links img {
+    width: 35px;
+    height: 35px;
+
+    display: block;
+
+    transition: transform 0.3s ease;
+}
+
+.social-links img:hover {
+    transform: scale(1.1);
+}
+
+.footer-mailing {
+    flex: 2;
+}
+
+.footer-mailing h3 {
+    font-size: 2rem;
+    font-weight: 800;
+
+    margin-bottom: 10px;
+}
+
+.footer-mailing p {
+    max-width: 400px;
+
+    margin-bottom: 20px;
+
+    color: white;
+
+    font-size: 1.1rem;
+}
+
+.footer-input {
+    display: block;
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 4px;
+
+    font-size: 1rem;
+
+    outline: none;
+}
+
+.footer-links {
+    flex: 1;
+}
+
+.footer-links ul {
+    list-style: none;
+
+    text-align: left;
+}
+
+.footer-links li {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #f29b59;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        padding: 8px 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .profile-content {
+        flex-direction: column;
+    }
+
+    .profile-card {
+        width: 100%;
+    }
+
+    .animals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section {
+        padding: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 28px;
+    }
+
+    .main-footer {
+        padding: 50px 25px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .footer-brand,
+    .footer-mailing,
+    .footer-links {
+        width: 100%;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer-mailing p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-input {
+        max-width: 100%;
+    }
+
+    .footer-links ul {
+        text-align: center;
+    }
+}
